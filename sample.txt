@@ -1,0 +1,4 @@
+Alice: We need to finalize onboarding checklist this week.
+Bob: Action - I will draft the checklist by Friday.
+Carla: We agreed to use Notion as the source of truth.
+Alice: Next step is to review with ops before Monday.
